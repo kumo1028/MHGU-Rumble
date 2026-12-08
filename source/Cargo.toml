@@ -1,0 +1,13 @@
+[package]
+name = "mhgu-rumble"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+bench = false
+
+[dependencies]
+mhgu-forge = { version = "2.0", features = ["allocator"] }
