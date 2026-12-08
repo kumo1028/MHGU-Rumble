@@ -1,8 +1,13 @@
 # MHGU Rumble
 
-Hit-accurate rumble for MHGURecomp, the PC port of Monster Hunter Generations Ultimate.
+Hit-accurate rumble for [MHGURecomp](https://github.com/morerokk/MHGURecomp), the PC port of Monster Hunter Generations Ultimate.
 
 你的手柄会在攻击打中怪物的瞬间震动，而不是按下按钮的时候。
+
+> [!IMPORTANT]
+> **A plugin, not a standalone.** It needs MHGURecomp 0.21.x (game 1.4.0) and hooks that port's hit system. Pure rumble: no game files are modified — delete the `.nro` and everything is gone.
+>
+> **插件而非独立模组。** 需要 MHGURecomp 0.21.x（游戏 1.4.0），钩住的是重编译版的命中系统。纯震动：不改任何游戏文件——删掉 `.nro` 即彻底移除。
 
 ## English
 
@@ -22,9 +27,13 @@ A few more details:
 - All 14 weapon types work, melee and ranged. Bow and bowgun shots get a shorter, sharper buzz.
 - Nothing else in the game is changed. No graphics, no FX, no gameplay tweaks.
 
+### Status
+
+v0.1. Hit-accurate rumble works across all 14 weapons. The light/medium/heavy tiers are tuned for solo hunting on Steam Deck (built-in controller); shots give a short pulse. Windows is untested — MHGURecomp runs there too, but the rumble path hasn't been verified.
+
 ### Installing
 
-Copy `mhgu_rumble.nro` into your MHGURecomp folder:
+Grab `mhgu_rumble.nro` from [Releases](../../releases) (or from this repo's root), then copy it into your MHGURecomp folder:
 
 ```
 data/romfs/nativeNX/plugins/mhgu_rumble.nro
@@ -91,9 +100,13 @@ MHGU Rumble 是个小插件，把游戏的命中系统接到手柄上。你的�
 - 十四种武器全支持，近战和远程都行。弓箭和弩炮的命中是更短更脆的一下。
 - 游戏其他东西都不动：不改画面、不改特效、不改玩法。
 
+### 状态
+
+v0.1。十四种武器的命中震动都已工作。轻/中/重三档是按 Deck（内置手柄）单人狩猎调的；射击是短脉冲。Windows 未验证——MHGURecomp 在 Windows 上也能跑，但震动路径还没实测过。
+
 ### 安装
 
-把 `mhgu_rumble.nro` 放进 MHGURecomp 游戏目录：
+从 [Releases](../../releases)（或仓库根目录）下载 `mhgu_rumble.nro`，放进 MHGURecomp 游戏目录：
 
 ```
 data/romfs/nativeNX/plugins/mhgu_rumble.nro
